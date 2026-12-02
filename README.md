@@ -41,5 +41,3 @@ This is general education. It is not investment advice and it is not a security 
 Velmère is a risk intelligence tool for crypto and smart contracts. Basic checks are free at [velmere.si](https://velmere.si). Automated analysis is a first filter, not a full audit, and we say so in every report.
 
 Found a mistake or want something added? Open an issue.
-# token-risk-checklist
-A plain checklist for reading a token contract before you trust it. Maintained by Velmère.
