@@ -1,2 +1,45 @@
+# Token risk checklist
+
+A plain checklist for reading a token contract before you trust it. Written by the team behind [Velmère](https://velmere.si).
+
+This is general education. It is not investment advice and it is not a security audit. A checklist helps you decide where to look. It does not replace a human review of the code.
+
+## 1. Who can change the rules
+
+- **Minting.** Can anyone create new tokens after launch? If yes, who, and is there a cap?
+- **Pausing and blocking.** Can an address pause transfers or block specific wallets?
+- **Fees and taxes.** Can the owner change buy or sell fees? A fee that can be raised to a very high value is a way to trap holders.
+- **Ownership.** Is ownership renounced, or only transferred to another wallet? Check the actual owner address on chain, not the label on a website.
+
+## 2. Can the code change after you read it
+
+- **Proxy contracts.** A proxy can swap its logic later. Find out who holds the upgrade key.
+- **Timelock.** Is there a delay between an upgrade being announced and being applied?
+- **Admin keys.** Is the admin a single wallet or a multisig? How many signers?
+
+## 3. Liquidity
+
+- **Where it sits.** Which pool, how deep, how much of the supply.
+- **Who controls it.** Is the liquidity locked, burned or held by a wallet that can withdraw it?
+- **Concentration.** If a few wallets hold most of the supply, price can move against you quickly.
+
+## 4. Permissions and delegation
+
+- **External calls.** Does the contract call out to other contracts, and can those be changed?
+- **Approvals.** Check what you have approved and revoke what you do not need.
+- **Delegation of account code (EIP-7702).** An account that delegates to contract code can behave differently from a plain wallet. Treat unexpected delegations as a warning sign.
+
+## 5. Before you act
+
+- Read the verified source if it exists. No verified source is a reason to be careful.
+- Test with a small amount before a large one.
+- Look at the first transactions and who funded the deployer.
+- If anything above is unclear, treat that as information.
+
+## About Velmère
+
+Velmère is a risk intelligence tool for crypto and smart contracts. Basic checks are free at [velmere.si](https://velmere.si). Automated analysis is a first filter, not a full audit, and we say so in every report.
+
+Found a mistake or want something added? Open an issue.
 # token-risk-checklist
 A plain checklist for reading a token contract before you trust it. Maintained by Velmère.
