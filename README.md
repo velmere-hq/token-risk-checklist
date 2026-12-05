@@ -22,11 +22,13 @@ This is general education. It is not investment advice and it is not a security 
 - **Where it sits.** Which pool, how deep, how much of the supply.
 - **Who controls it.** Is the liquidity locked, burned or held by a wallet that can withdraw it?
 - **Concentration.** If a few wallets hold most of the supply, price can move against you quickly.
+- **What a sale would cost.** A pool can look big and still be shallow for your size. Our free [liquidity check](https://velmere.si/en/tools/liquidity) reads live reserves on Uniswap V2, SushiSwap and V3 pairs with WETH and shows the loss for a given sale, plus what happens if most of the liquidity is pulled.
 
 ## 4. Permissions and delegation
 
 - **External calls.** Does the contract call out to other contracts, and can those be changed?
 - **Approvals.** Check what you have approved and revoke what you do not need.
+- **Signatures, not only transactions.** Permit and Permit2 requests look like a harmless signature but can grant the same allowance as an approve. Paste the request into our free [pre-sign check](https://velmere.si/en/tools/pre-sign) to see what it does. Nothing is signed, sent or stored.
 - **Delegation of account code (EIP-7702).** An account that delegates to contract code can behave differently from a plain wallet. Treat unexpected delegations as a warning sign.
 
 ## 5. Before you act
