@@ -21,6 +21,7 @@ This is general education. It is not investment advice and it is not a security 
 
 - **Where it sits.** Which pool, how deep, how much of the supply.
 - **Who controls it.** Is the liquidity locked, burned or held by a wallet that can withdraw it?
+- **What the lock covers.** Which pool is locked, what share of its LP tokens, and when do they unlock? A lock on a small pool can look impressive while most trading happens in another one.
 - **Concentration.** If a few wallets hold most of the supply, price can move against you quickly.
 - **What a sale would cost.** A pool can look big and still be shallow for your size. Our free [liquidity check](https://velmere.si/en/tools/liquidity) reads live reserves on Uniswap V2, SushiSwap and V3 pairs with WETH and shows the loss for a given sale, plus what happens if most of the liquidity is pulled.
 
