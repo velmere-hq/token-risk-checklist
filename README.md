@@ -13,7 +13,7 @@ This is general education. It is not investment advice and it is not a security 
 
 ## 2. Can the code change after you read it
 
-- **Proxy contracts.** A proxy can swap its logic later. Find out who holds the upgrade key.
+- **Proxy contracts.** A proxy can swap its logic later. Find out who holds the upgrade key. Renounced ownership does not settle this, because the upgrade key can belong to a separate admin.
 - **Timelock.** Is there a delay between an upgrade being announced and being applied?
 - **Admin keys.** Is the admin a single wallet or a multisig? How many signers?
 
@@ -28,7 +28,8 @@ This is general education. It is not investment advice and it is not a security 
 ## 4. Permissions and delegation
 
 - **External calls.** Does the contract call out to other contracts, and can those be changed?
-- **Approvals.** Check what you have approved and revoke what you do not need.
+- **Failed transfers.** Some tokens return `false` instead of reverting when a transfer fails. A contract that takes such a token without checking the result can record a deposit that never arrived. [ForceDAO lost about $367,000 this way in April 2021](https://www.halborn.com/blog/post/explained-the-forcedao-hack-april-2021).
+- **Approvals.** Approve only the amount you need. An unlimited approval usually stays in place after the swap is done. Check what you have approved and revoke what you do not need.
 - **Signatures, not only transactions.** Permit and Permit2 requests look like a harmless signature but can grant the same allowance as an approve. Paste the request into our free [pre-sign check](https://velmere.si/en/tools/pre-sign) to see what it does. Nothing is signed, sent or stored.
 - **Delegation of account code (EIP-7702).** An account that delegates to contract code can behave differently from a plain wallet. Treat unexpected delegations as a warning sign.
 
