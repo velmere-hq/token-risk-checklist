@@ -33,6 +33,7 @@ This is general education. It is not investment advice and it is not a security 
 - **Failed transfers.** Some tokens return `false` instead of reverting when a transfer fails. A contract that takes such a token without checking the result can record a deposit that never arrived. [ForceDAO lost about $367,000 this way in April 2021](https://www.halborn.com/blog/post/explained-the-forcedao-hack-april-2021).
 - **Approvals.** Approve only the amount you need. An unlimited approval usually stays in place after the swap is done. Check what you have approved and revoke what you do not need.
 - **Signatures, not only transactions.** Permit and Permit2 requests look like a harmless signature but can grant the same allowance as an approve. Paste the request into our free [pre-sign check](https://velmere.si/en/tools/pre-sign) to see what it does. Nothing is signed, sent or stored.
+- **Fake signatures.** If a contract moves tokens on a signature, what does it do with an invalid one? In December 2021 the code of Polygon's MATIC token did not reject a broken signature and did not check the sender's balance. [About 9.28 billion MATIC was at risk and 801,601 MATIC was stolen before the fix](https://immunefi.com/blog/bug-fix-reviews/polygon-lack-of-balance-check-bugfix-review-2-2m-bounty/).
 - **Delegation of account code (EIP-7702).** An account that delegates to contract code can behave differently from a plain wallet. Treat unexpected delegations as a warning sign.
 
 ## 5. Before you act
