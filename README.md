@@ -10,12 +10,14 @@ This is general education. It is not investment advice and it is not a security 
 - **Pausing and blocking.** Can an address pause transfers or block specific wallets?
 - **Fees and taxes.** Can the owner change buy or sell fees? A fee that can be raised to a very high value is a way to trap holders.
 - **Ownership.** Is ownership renounced, or only transferred to another wallet? Check the actual owner address on chain, not the label on a website.
+- **Unclaimed ownership.** Can a stranger become the owner? In November 2017 someone took over a shared Parity wallet library that nobody had initialised, then destroyed it. [Every wallet that relied on it was frozen](https://github.com/openethereum/parity-ethereum/issues/6995), about $150 million at the time.
 
 ## 2. Can the code change after you read it
 
 - **Proxy contracts.** A proxy can swap its logic later. Find out who holds the upgrade key. Renounced ownership does not settle this, because the upgrade key can belong to a separate admin.
 - **Timelock.** Is there a delay between an upgrade being announced and being applied?
 - **Admin keys.** Is the admin a single wallet or a multisig? How many signers?
+- **Updates after an audit.** An audit covers the code that was checked, not the version that comes later. Compare the audit date with the last change of the live code. [The Nomad bridge lost about $190 million in August 2022](https://www.halborn.com/blog/post/explained-the-nomad-hack-august-2022) after an update let unproven withdrawals pass as proven.
 
 ## 3. Liquidity
 
