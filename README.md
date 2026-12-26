@@ -27,6 +27,7 @@ This is general education. It is not investment advice and it is not a security 
 - **What the lock covers.** Which pool is locked, what share of its LP tokens, and when do they unlock? A lock on a small pool can look impressive while most trading happens in another one.
 - **Concentration.** If a few wallets hold most of the supply, price can move against you quickly.
 - **Selling rules.** Can you sell at any time, or only under conditions? In 2021 many SQUID holders [could not sell because of an "anti-dump" rule](https://coinmarketcap.com/academy/article/i-lost-everything-how-squid-game-token-collapsed) while the price was still rising.
+- **Exchange support.** If the token is moving to a new contract or chain, does your exchange support the move? Write down the last day to trade and the last day to withdraw. PNUT was up sharply in the week when [Bybit ended its spot trading](https://announcements.bybit.com/en/article/notice-of-pnut-delisting--artd7568f75fb51/) on 24 December 2026.
 - **What a sale would cost.** A pool can look big and still be shallow for your size. Our free [liquidity check](https://velmere.si/en/tools/liquidity) reads live reserves on Uniswap V2, SushiSwap and V3 pairs with WETH and shows the loss for a given sale, plus what happens if most of the liquidity is pulled.
 
 ## 4. Permissions and delegation
