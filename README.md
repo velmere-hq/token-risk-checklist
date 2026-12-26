@@ -15,6 +15,7 @@ This is general education. It is not investment advice and it is not a security 
 ## 2. Can the code change after you read it
 
 - **Proxy contracts.** A proxy can swap its logic later. Find out who holds the upgrade key. Renounced ownership does not settle this, because the upgrade key can belong to a separate admin.
+- **Renamed upgrade functions.** Do not search only for `upgradeTo`. In the [original 2021 SQUID contract on BNB Chain](https://repo.sourcify.dev/56/0x87230146E138d3F296a9a77e497A2A83012e9Bc5) the function that replaces the code is called `approveTo`. Read the EIP-1967 admin slot as well as `owner()`: here the owner is empty, but one ordinary wallet still holds the upgrade right (read on 26 December 2026).
 - **Timelock.** Is there a delay between an upgrade being announced and being applied?
 - **Admin keys.** Is the admin a single wallet or a multisig? How many signers?
 - **Updates after an audit.** An audit covers the code that was checked, not the version that comes later. Compare the audit date with the last change of the live code. [The Nomad bridge lost about $190 million in August 2022](https://www.halborn.com/blog/post/explained-the-nomad-hack-august-2022) after an update let unproven withdrawals pass as proven.
@@ -25,6 +26,7 @@ This is general education. It is not investment advice and it is not a security 
 - **Who controls it.** Is the liquidity locked, burned or held by a wallet that can withdraw it?
 - **What the lock covers.** Which pool is locked, what share of its LP tokens, and when do they unlock? A lock on a small pool can look impressive while most trading happens in another one.
 - **Concentration.** If a few wallets hold most of the supply, price can move against you quickly.
+- **Selling rules.** Can you sell at any time, or only under conditions? In 2021 many SQUID holders [could not sell because of an "anti-dump" rule](https://coinmarketcap.com/academy/article/i-lost-everything-how-squid-game-token-collapsed) while the price was still rising.
 - **What a sale would cost.** A pool can look big and still be shallow for your size. Our free [liquidity check](https://velmere.si/en/tools/liquidity) reads live reserves on Uniswap V2, SushiSwap and V3 pairs with WETH and shows the loss for a given sale, plus what happens if most of the liquidity is pulled.
 
 ## 4. Permissions and delegation
